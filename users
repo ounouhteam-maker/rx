@@ -1,0 +1,23 @@
+# Privilege 1 — read-only user
+user1   Cleartext-Password := "password1"
+        Service-Type = NAS-Prompt-User,
+        Cisco-AVPair = "shell:priv-lvl=1",
+        Reply-Message = "Welcome user1 | Access Level: READ-ONLY (Privilege 1) | Unauthorized access is prohibited."
+
+# Privilege 10 — operator
+user10  Cleartext-Password := "password10"
+        Service-Type = NAS-Prompt-User,
+        Cisco-AVPair = "shell:priv-lvl=10",
+        Reply-Message = "Welcome user10 | Access Level: OPERATOR (Privilege 10) | Your session is being monitored."
+
+# Privilege 15 — admin (full access)
+admin   Cleartext-Password := "adminpass"
+        Service-Type = NAS-Prompt-User,
+        Cisco-AVPair = "shell:priv-lvl=15",
+        Reply-Message = "Welcome admin | Access Level: ADMINISTRATOR (Privilege 15) | All actions are logged."
+
+# Privilege 15 — oussama
+oussama Cleartext-Password := "nouha"
+        Service-Type = NAS-Prompt-User,
+        Cisco-AVPair = "shell:priv-lvl=15",
+        Reply-Message = "Welcome oussama | Access Level: ADMINISTRATOR (Privilege 15) | All actions are logged."
